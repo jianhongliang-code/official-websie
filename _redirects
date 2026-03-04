@@ -1,0 +1,10 @@
+/ /index.html 200!
+/app /app/index.html 200!
+/app/* /app/index.html 200!
+
+/api/chat /.netlify/functions/chat 200!
+/api/career /.netlify/functions/career 200!
+/api/register /.netlify/functions/register 200!
+/api/xblock/chat /.netlify/functions/xblock_chat 200!
+/api/xblock/evaluate /.netlify/functions/xblock_evaluate 200!
+/api/rag/query /.netlify/functions/rag_query 200!

@@ -1,0 +1,78 @@
+[build]
+  command = "bash -lc 'mkdir -p dist && cp -f index.html dist/ && if [ -f privacy.html ]; then cp -f privacy.html dist/; fi && if [ -f terms.html ]; then cp -f terms.html dist/; fi && if [ -f ILAP_Crest.jpg ]; then cp -f ILAP_Crest.jpg dist/; fi && if [ -d images ]; then cp -r images dist/; fi && if [ -d styles ]; then mkdir -p dist/styles && cp -r styles/* dist/styles/; fi && if [ -d scripts ]; then mkdir -p dist/scripts && cp -r scripts/* dist/scripts/; fi && if [ -d assets ]; then cp -r assets dist/; fi && if [ -d app ]; then mkdir -p dist/app && cp -r app/* dist/app/; fi'"
+  publish = "dist"
+
+[build.environment]
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/api/chat"
+  to = "/.netlify/functions/chat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/career"
+  to = "/.netlify/functions/career"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/register"
+  to = "/.netlify/functions/register"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/xblock/chat"
+  to = "/.netlify/functions/xblock_chat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/xblock/evaluate"
+  to = "/.netlify/functions/xblock_evaluate"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/rag/query"
+  to = "/.netlify/functions/rag_query"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/app"
+  to = "/app/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/app/*"
+  to = "/app/index.html"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/app/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    Content-Security-Policy = "upgrade-insecure-requests"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"

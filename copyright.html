@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="pages.copyright.title">版权说明 | ILA Paris</title>
+  <style>
+    body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei","Hiragino Sans GB",Arial,sans-serif;margin:0;padding:24px;line-height:1.6;color:#0f172a;background:#fff}
+    .container{max-width:880px;margin:0 auto}
+    a{color:#0A1F62;text-decoration:none}
+    a:hover{text-decoration:underline}
+    h1{font-size:24px;margin:0 0 16px}
+    h2{font-size:18px;margin:24px 0 8px}
+    p{margin:8px 0}
+    .back{margin-top:24px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+      <div style="font-weight:700;color:#0A1F62">ILA Paris</div>
+      <select id="language-switcher" style="padding:6px 10px;border:1px solid #cbd5e1;border-radius:6px">
+        <option value="zh-CN">中文（简体）</option>
+        <option value="zh-TW">中文（繁體）</option>
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        <option value="it">Italiano</option>
+        <option value="ar">العربية</option>
+      </select>
+    </div>
+    <h1 data-i18n="pages.copyright.h1">版权说明</h1>
+    <p data-i18n="pages.copyright.intro">本页面说明 ILA Paris 网站的内容版权与使用许可范围。除非另有说明，本站文字、图片、图形、标识、版式与程序代码等均受版权与相关法律的保护。</p>
+    <h2 data-i18n="pages.copyright.ownershipTitle">权属与许可</h2>
+    <p data-i18n="pages.copyright.ownershipDesc">未经 ILA Paris 明确书面许可，任何个人或组织不得擅自复制、改编、转载、分发或用于商业用途。获授权使用的合作方需严格遵循授权范围与品牌规范。</p>
+    <h2 data-i18n="pages.copyright.thirdpartyTitle">第三方素材</h2>
+    <p data-i18n="pages.copyright.thirdpartyDesc">部分素材可能来源于合法授权的第三方或公共资源库，版权与许可条款以其原始协议为准。如需进一步了解或申请使用，请与我们联系。</p>
+    <h2 data-i18n="pages.copyright.infringementTitle">侵权与反馈</h2>
+    <p data-i18n="pages.copyright.infringementDesc">如认为本站某些内容可能存在版权问题，请提供充分证明材料与联系方式，我们将在核实后及时处理。</p>
+    <div class="back"><a href="/">返回首页</a></div>
+  </div>
+  <script>
+    window.translations = window.translations || { 'zh-CN': {}, 'zh-TW': {}, 'en': {}, 'fr': {}, 'es': {}, 'it': {}, 'ar': {} };
+    window.t = window.t || function(key){ try{ const lang = window.__lang; const dict = window.translations[lang]||{}; const parts=String(key||'').split('.'); let cur=dict; for(let i=0;i<parts.length;i++){ const p=parts[i]; if(cur&&typeof cur==='object'&&Object.prototype.hasOwnProperty.call(cur,p)){ cur=cur[p]; } else { return undefined; } } return typeof cur==='string'?cur:undefined; }catch(_){ return undefined; } };
+    (function(){
+      var tr = window.translations || {};
+      tr['zh-CN'].pages = Object.assign({}, tr['zh-CN'].pages||{}, { copyright: { title: '版权说明 | ILA Paris', h1: '版权说明', intro: '本页面说明 ILA Paris 网站的内容版权与使用许可范围。除非另有说明，本站文字、图片、图形、标识、版式与程序代码等均受版权与相关法律的保护。', ownershipTitle: '权属与许可', ownershipDesc: '未经 ILA Paris 明确书面许可，任何个人或组织不得擅自复制、改编、转载、分发或用于商业用途。获授权使用的合作方需严格遵循授权范围与品牌规范。', thirdpartyTitle: '第三方素材', thirdpartyDesc: '部分素材可能来源于合法授权的第三方或公共资源库，版权与许可条款以其原始协议为准。如需进一步了解或申请使用，请与我们联系。', infringementTitle: '侵权与反馈', infringementDesc: '如认为本站某些内容可能存在版权问题，请提供充分证明材料与联系方式，我们将在核实后及时处理。' } });
+      tr['zh-TW'].pages = Object.assign({}, tr['zh-TW'].pages||{}, { copyright: { title: '版權說明 | ILA Paris', h1: '版權說明', intro: '本頁說明 ILA Paris 網站內容之版權與使用授權範圍。除另有註明，本站之文字、圖片、圖形、標誌、版式與程式碼等皆受版權與相關法律保護。', ownershipTitle: '權屬與授權', ownershipDesc: '未經 ILA Paris 書面許可，任何個人或組織不得擅自複製、改作、轉載、散布或用於商業目的。獲授權之合作方須嚴格遵守授權範圍與品牌規範。', thirdpartyTitle: '第三方素材', thirdpartyDesc: '部分素材可能來源於合法授權之第三方或公共資源庫，版權與授權條款以其原始協議為準。欲瞭解或申請使用，請與我們聯絡。', infringementTitle: '侵權與回饋', infringementDesc: '若認為本站內容疑涉版權問題，請提供充分佐證與聯絡方式；經查證後將儘速處理。' } });
+      tr['en'].pages = Object.assign({}, tr['en'].pages||{}, { copyright: { title: 'Copyright Notice | ILA Paris', h1: 'Copyright Notice', intro: 'This page outlines copyright and permitted use of ILA Paris website content. Unless otherwise stated, text, images, graphics, logos, layout and code are protected by copyright and applicable laws.', ownershipTitle: 'Ownership & License', ownershipDesc: 'No reproduction, adaptation, redistribution or commercial use without prior written consent from ILA Paris. Authorized partners must comply with license scope and brand guidelines.', thirdpartyTitle: 'Third‑party Assets', thirdpartyDesc: 'Some assets may come from licensed third parties or public repositories; copyright and license terms follow their original agreements. Contact us for details or permissions.', infringementTitle: 'Infringement & Feedback', infringementDesc: 'If you believe any content may infringe rights, provide evidence and contact details; we will review and address promptly.' } });
+      tr['fr'].pages = Object.assign({}, tr['fr'].pages||{}, { copyright: { title: 'Mention de Copyright | ILA Paris', h1: 'Mention de Copyright', intro: 'Cette page présente les droits d’auteur et l’usage autorisé du contenu du site ILA Paris. Sauf indication contraire, textes, images, graphismes, logos, mise en page et code sont protégés.', ownershipTitle: 'Titularité & Licence', ownershipDesc: 'Aucune reproduction, adaptation, redistribution ou usage commercial sans accord écrit préalable d’ILA Paris. Les partenaires autorisés doivent respecter le périmètre de licence et la charte de marque.', thirdpartyTitle: 'Ressources tierces', thirdpartyDesc: 'Certaines ressources proviennent de tiers licenciés ou de dépôts publics ; les droits et licences suivent leurs accords d’origine. Contactez‑nous pour plus d’informations.', infringementTitle: 'Signalement & Retour', infringementDesc: 'En cas de suspicion d’atteinte aux droits, fournissez des preuves et vos coordonnées ; nous traiterons rapidement après vérification.' } });
+      tr['es'].pages = Object.assign({}, tr['es'].pages||{}, { copyright: { title: 'Aviso de Copyright | ILA Paris', h1: 'Aviso de Copyright', intro: 'Esta página detalla los derechos de autor y uso permitido del contenido del sitio de ILA Paris. Salvo indicación, textos, imágenes, gráficos, logotipos, maquetación y código están protegidos.', ownershipTitle: 'Titularidad y Licencia', ownershipDesc: 'No se permite la reproducción, adaptación, redistribución ni uso comercial sin consentimiento escrito de ILA Paris. Los socios autorizados deben respetar el alcance de la licencia y la marca.', thirdpartyTitle: 'Recursos de terceros', thirdpartyDesc: 'Algunos recursos pueden provenir de terceros licenciados o repositorios públicos; los términos siguen sus acuerdos originales. Contáctenos para detalles o permisos.', infringementTitle: 'Infracción y Feedback', infringementDesc: 'Si considera que algún contenido puede infringir derechos, proporcione pruebas y contacto; lo revisaremos y actuaremos con prontitud.' } });
+      tr['it'].pages = Object.assign({}, tr['it'].pages||{}, { copyright: { title: 'Avviso di Copyright | ILA Paris', h1: 'Avviso di Copyright', intro: 'Questa pagina descrive diritti d’autore e uso consentito dei contenuti del sito ILA Paris. Salvo diversa indicazione, testi, immagini, grafica, loghi, layout e codice sono protetti.', ownershipTitle: 'Titolarità e Licenza', ownershipDesc: 'Vietata la riproduzione, adattamento, redistribuzione o uso commerciale senza consenso scritto di ILA Paris. I partner autorizzati devono rispettare portata e linee guida del brand.', thirdpartyTitle: 'Risorse di terze parti', thirdpartyDesc: 'Alcune risorse provengono da terze parti con licenza o repository pubblici; diritti e licenze seguono gli accordi originali. Contattaci per dettagli o permessi.', infringementTitle: 'Violazioni e Segnalazioni', infringementDesc: 'Se ritieni che un contenuto violi diritti, fornisci prove e recapiti; verificheremo e agiremo tempestivamente.' } });
+      tr['ar'].pages = Object.assign({}, tr['ar'].pages||{}, { copyright: { title: 'إشعار حقوق النشر | ILA Paris', h1: 'إشعار حقوق النشر', intro: 'توضح هذه الصفحة حقوق النشر والاستخدام المسموح لمحتوى موقع ILA Paris. ما لم يُذكر خلاف ذلك، فإن النصوص والصور والرسومات والشعارات والتصميم والرموز محمية بالقوانين.', ownershipTitle: 'الملكية والترخيص', ownershipDesc: 'لا يُسمح بالنسخ أو التعديل أو إعادة التوزيع أو الاستخدام التجاري دون موافقة خطية مسبقة من ILA Paris. يجب على الشركاء المرخّص لهم الالتزام بنطاق الترخيص وإرشادات العلامة.', thirdpartyTitle: 'مواد من جهات خارجية', thirdpartyDesc: 'قد تأتي بعض المواد من جهات خارجية مرخّصة أو مستودعات عامة؛ تتبع الشروط اتفاقياتها الأصلية. تواصل معنا للتفاصيل أو الأذونات.', infringementTitle: 'انتهاك وردود', infringementDesc: 'إذا كنت تعتقد أن أي محتوى ينتهك الحقوق، فزوّدنا بالأدلة وبيانات الاتصال؛ سنراجع ونتخذ الإجراءات سريعًا.' } });
+      window.translations = tr;
+    })();
+    function t(key){ const langDict = translations[window.__lang] || {}; const parts = String(key||'').split('.'); let cur = langDict; for (let i=0;i<parts.length;i++){ const p=parts[i]; if (cur && typeof cur==='object' && Object.prototype.hasOwnProperty.call(cur,p)) cur=cur[p]; else return undefined; } return typeof cur==='string'?cur:undefined; }
+    function applyLang(lang){ window.__lang = lang; localStorage.setItem('ila-lang', lang); document.documentElement.lang = (lang==='zh-TW')?'zh-Hant':lang; document.documentElement.dir = (lang==='ar')?'rtl':'ltr'; document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); const v=t(k); if (v && el.tagName!=='TITLE') el.textContent=v; else if (el.tagName==='TITLE') document.title=v||document.title; }); }
+    (function(){ const sel=document.getElementById('language-switcher'); const saved=localStorage.getItem('ila-lang')||'zh-CN'; sel.value=saved; applyLang(saved); sel.addEventListener('change',(e)=>applyLang(e.target.value)); })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="developer.page_title">ILA PARIS Developer | Template, Integration, AI Agent</title>
+    <meta name="description" content="ILA PARIS Developer Platform. Explore our Templates, Integrations, and AI Agents." data-i18n="developer.meta_description">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="scripts/translations_fix.js"></script>
+    <script>
+      (function(){
+        function getLang(){
+          var p = new URLSearchParams(location.search);
+          var l = localStorage.getItem('ila-lang') || p.get('lang') || localStorage.getItem('lang') || 'zh-CN';
+          return l;
+        }
+        function setLang(l){
+          localStorage.setItem('ila-lang', l);
+          localStorage.setItem('lang', l);
+          var u = new URL(location.href);
+          u.searchParams.set('lang', l);
+          history.replaceState(null, '', u.toString());
+        }
+        document.addEventListener('DOMContentLoaded', function(){
+          var saved = getLang();
+          if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+          var sel = document.getElementById('language-switcher');
+          if (sel) sel.value = saved;
+          if (typeof window.applyLang === 'function') { window.applyLang(saved); }
+          if (sel) sel.addEventListener('change', function(){
+            setLang(sel.value);
+            if (typeof window.applyLang === 'function') { window.applyLang(sel.value); }
+          });
+        });
+      })();
+    </script>
+    <link rel="stylesheet" href="styles/site.css">
+    <script src="scripts/app.js" defer></script>
+  </head>
+  <body class="min-h-screen font-serif text-gray-800 text-[15px] md:text-base leading-relaxed">
+    <nav class="bg-white/90 backdrop-blur-md shadow-md sticky top-0 z-50 border-b-2 border-vi-blue">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <div class="flex-shrink-0 flex items-center space-x-3 rtl:space-x-reverse">
+            <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+              <img class="h-8 w-auto" src="images/ILAP_Crest.jpg" onerror="this.onerror=null;this.src='https://placehold.co/100x40/0A1F62/FFF8E6?text=ILA+PARIS';" alt="ILA PARIS Logo">
+              <span class="text-xl font-bold text-vi-blue tracking-wider hidden md:block">ILA PARIS</span>
+            </a>
+          </div>
+          <div class="flex items-center space-x-3 rtl:space-x-reverse">
+            <div class="hidden lg:ml-6 rtl:lg:ml-0 rtl:lg:mr-6 lg:flex lg:space-x-6 rtl:space-x-reverse">
+              <a href="index.html#home" class="text-gray-600 hover:text-vi-red transition font-bold text-sm" data-i18n="nav.home">Home</a>
+              <a href="index.html#programs" class="text-gray-600 hover:text-vi-red transition font-bold text-sm" data-i18n="nav.programs">Programs</a>
+            </div>
+            <select id="language-switcher" class="bg-vi-cream text-vi-blue border border-vi-blue rounded-sm p-1 text-sm font-bold ml-4 rtl:ml-0 rtl:mr-4">
+              <option value="zh-CN">简体中文</option>
+              <option value="zh-TW">繁體中文</option>
+              <option value="en">English</option>
+              <option value="fr">Français</option>
+              <option value="es">Español</option>
+              <option value="ar">العربية</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="text-center py-16 bg-vi-cream border-b border-vi-blue/10">
+      <h1 class="text-4xl sm:text-6xl font-extrabold text-vi-blue mb-4" data-i18n="developer.title">Developer Platform</h1>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8 font-normal" data-i18n="developer.subtitle">
+        Empowering innovation with Templates, Integrations, and AI Agents.
+      </p>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-24">
+      <!-- Template Section -->
+      <section id="template" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold text-vi-blue mb-6" data-i18n="developer.template.title">Template</h2>
+          <p class="text-lg text-gray-700 mb-6" data-i18n="developer.template.desc">
+            Standardized, high-quality code templates for rapid development. Covering frontend, backend, and full-stack scenarios.
+          </p>
+          <ul class="list-disc pl-5 space-y-2 text-gray-600">
+            <li data-i18n="developer.template.list.1">Responsive Web Templates</li>
+            <li data-i18n="developer.template.list.2">Admin Dashboard Kits</li>
+            <li data-i18n="developer.template.list.3">Landing Page Starters</li>
+          </ul>
+        </div>
+        <div class="bg-gray-100 rounded-lg h-64 flex items-center justify-center border border-gray-200">
+           <span class="text-gray-400 font-bold text-xl">Template Preview</span>
+        </div>
+      </section>
+
+      <!-- Integration Section -->
+      <section id="integration" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center md:flex-row-reverse">
+        <div class="order-first md:order-last">
+          <h2 class="text-3xl font-extrabold text-vi-blue mb-6" data-i18n="developer.integration.title">Integration</h2>
+          <p class="text-lg text-gray-700 mb-6" data-i18n="developer.integration.desc">
+            Seamlessly connect with third-party services and APIs. Enhance your applications with powerful integrations.
+          </p>
+          <ul class="list-disc pl-5 space-y-2 text-gray-600">
+            <li data-i18n="developer.integration.list.1">Payment Gateways</li>
+            <li data-i18n="developer.integration.list.2">CRM & ERP Connectors</li>
+            <li><a href="notion-integration.html" class="text-vi-blue hover:underline" data-i18n="developer.integration.list.3">Notion Marketplace Integration</a></li>
+          </ul>
+        </div>
+        <div class="bg-gray-100 rounded-lg h-64 flex items-center justify-center border border-gray-200">
+           <span class="text-gray-400 font-bold text-xl">Integration Preview</span>
+        </div>
+      </section>
+
+      <!-- AI Agent Section -->
+      <section id="ai-agent" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold text-vi-blue mb-6" data-i18n="developer.ai_agent.title">AI Agent</h2>
+          <p class="text-lg text-gray-700 mb-6" data-i18n="developer.ai_agent.desc">
+            Intelligent agents powered by LLMs to automate tasks and provide smart assistance.
+          </p>
+          <ul class="list-disc pl-5 space-y-2 text-gray-600">
+            <li data-i18n="developer.ai_agent.list.1">Customer Support Bots</li>
+            <li data-i18n="developer.ai_agent.list.2">Data Analysis Agents</li>
+            <li data-i18n="developer.ai_agent.list.3">Personal Assistants</li>
+          </ul>
+        </div>
+        <div class="bg-gray-100 rounded-lg h-64 flex items-center justify-center border border-gray-200">
+           <span class="text-gray-400 font-bold text-xl">AI Agent Preview</span>
+        </div>
+      </section>
+    </div>
+
+    <div class="footer bg-gray-50 border-t border-gray-200 mt-12 py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+         <div class="mb-6">
+          <a href="index.html" class="text-vi-blue font-bold hover:underline" data-i18n="nav.home">Back to Home</a>
+         </div>
+         <div><span class="text-gray-500 text-sm" data-i18n="copyright">© 2025 ILA Paris. All Rights Reserved.</span></div>
+      </div>
+    </div>
+
+  </body>
+</html>

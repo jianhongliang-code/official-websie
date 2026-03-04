@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="pages.privacy.title">隐私政策 | ILA Paris</title>
+  <style>
+    body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei","Hiragino Sans GB",Arial,sans-serif;margin:0;padding:24px;line-height:1.6;color:#0f172a;background:#fff}
+    .container{max-width:880px;margin:0 auto}
+    a{color:#0A1F62;text-decoration:none}
+    a:hover{text-decoration:underline}
+    h1{font-size:24px;margin:0 0 16px}
+    h2{font-size:18px;margin:24px 0 8px}
+    p{margin:8px 0}
+    .back{margin-top:24px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+      <div style="font-weight:700;color:#0A1F62">ILA Paris</div>
+      <select id="language-switcher" style="padding:6px 10px;border:1px solid #cbd5e1;border-radius:6px">
+        <option value="zh-CN">中文（简体）</option>
+        <option value="zh-TW">中文（繁體）</option>
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        <option value="it">Italiano</option>
+        <option value="ar">العربية</option>
+      </select>
+    </div>
+    <h1 data-i18n="pages.privacy.h1">隐私政策</h1>
+    <p data-i18n="pages.privacy.intro">我们重视您的隐私与数据安全。本页面说明我们收集哪些信息、如何使用与保存这些信息，以及您的权利。</p>
+    <h2 data-i18n="pages.privacy.collectTitle">信息收集</h2>
+    <p data-i18n="pages.privacy.collectDesc">在您提交报名或与我们沟通时，我们可能收集您的姓名、邮箱、电话及相关背景信息，以便提供咨询与教学服务。</p>
+    <h2 data-i18n="pages.privacy.useTitle">信息使用</h2>
+    <p data-i18n="pages.privacy.useDesc">我们仅在提供教育服务、改进产品与用户体验、履行法律义务的范围内使用您的信息，不会用于未获授权的用途。</p>
+    <h2 data-i18n="pages.privacy.securityTitle">信息安全</h2>
+    <p data-i18n="pages.privacy.securityDesc">我们采取合理的技术与管理措施保护信息安全。如需删除或导出您的个人信息，请通过联系页面与我们取得联系。</p>
+    <h2 data-i18n="pages.privacy.cookiesTitle">Cookies</h2>
+    <p data-i18n="pages.privacy.cookiesDesc">本站可能使用 Cookies 以改善浏览体验与统计分析。您可在浏览器设置中禁用 Cookies。</p>
+    <h2 data-i18n="pages.privacy.contactTitle">联系我们</h2>
+    <p data-i18n="pages.privacy.contactDesc">如对隐私政策有任何疑问或诉求，请访问首页的联系模块并提交请求。</p>
+    <div class="back"><a href="/">返回首页</a></div>
+  </div>
+  <script>
+    window.translations = window.translations || { 'zh-CN': {}, 'zh-TW': {}, 'en': {}, 'fr': {}, 'es': {}, 'it': {}, 'ar': {} };
+    window.t = window.t || function(key){ try{ const lang = window.__lang; const dict = window.translations[lang]||{}; const parts=String(key||'').split('.'); let cur=dict; for(let i=0;i<parts.length;i++){ const p=parts[i]; if(cur&&typeof cur==='object'&&Object.prototype.hasOwnProperty.call(cur,p)){ cur=cur[p]; } else { return undefined; } } return typeof cur==='string'?cur:undefined; }catch(_){ return undefined; } };
+    (function(){
+      var tr = window.translations || {};
+      tr['zh-CN'].pages = Object.assign({}, tr['zh-CN'].pages||{}, { privacy: { title: '隐私政策 | ILA Paris', h1: '隐私政策', intro: '我们重视您的隐私与数据安全。本页面说明我们收集哪些信息、如何使用与保存这些信息，以及您的权利。', collectTitle: '信息收集', collectDesc: '在您提交报名或与我们沟通时，我们可能收集您的姓名、邮箱、电话及相关背景信息，以便提供咨询与教学服务。', useTitle: '信息使用', useDesc: '我们仅在提供教育服务、改进产品与用户体验、履行法律义务的范围内使用您的信息，不会用于未获授权的用途。', securityTitle: '信息安全', securityDesc: '我们采取合理的技术与管理措施保护信息安全。如需删除或导出您的个人信息，请通过联系页面与我们取得联系。', cookiesTitle: 'Cookies', cookiesDesc: '本站可能使用 Cookies 以改善浏览体验与统计分析。您可在浏览器设置中禁用 Cookies。', contactTitle: '联系我们', contactDesc: '如对隐私政策有任何疑问或诉求，请访问首页的联系模块并提交请求。' } });
+      tr['zh-TW'].pages = Object.assign({}, tr['zh-TW'].pages||{}, { privacy: { title: '隱私政策 | ILA Paris', h1: '隱私政策', intro: '我們重視您的隱私與資料安全。此頁說明我們如何蒐集、使用與保存資料，以及您的權利。', collectTitle: '資訊蒐集', collectDesc: '在您提交報名或與我們聯繫時，可能蒐集姓名、郵箱、電話與背景資訊，以便提供服務。', useTitle: '資訊使用', useDesc: '僅於提供教育服務、改善產品與體驗、履行法規之範圍內使用，不作未授權用途。', securityTitle: '資訊安全', securityDesc: '採取合理技術與管理措施保護資訊安全。若需刪除或匯出您的資料，請透過聯絡頁面與我們取得聯繫。', cookiesTitle: 'Cookies', cookiesDesc: '本站可能使用 Cookies 以改善瀏覽體驗與統計分析。您可於瀏覽器設定中停用 Cookies。', contactTitle: '聯絡我們', contactDesc: '如對隱私政策有任何疑問，請至首頁聯絡模組提交請求。' } });
+      tr['en'].pages = Object.assign({}, tr['en'].pages||{}, { privacy: { title: 'Privacy Policy | ILA Paris', h1: 'Privacy Policy', intro: 'We value your privacy and data security. This page explains what we collect, how we use and store it, and your rights.', collectTitle: 'Data Collection', collectDesc: 'When you register or contact us, we may collect your name, email, phone, and background information to provide services.', useTitle: 'Data Use', useDesc: 'We use your information only to deliver educational services, improve products and experience, and meet legal obligations.', securityTitle: 'Security', securityDesc: 'We take reasonable technical and organizational measures to protect data. To delete or export your data, contact us.', cookiesTitle: 'Cookies', cookiesDesc: 'We may use cookies to improve your browsing experience and analytics. You can disable cookies in your browser settings.', contactTitle: 'Contact Us', contactDesc: 'For questions, please visit the contact section on the homepage.' } });
+      tr['fr'].pages = Object.assign({}, tr['fr'].pages||{}, { privacy: { title: 'Politique de Confidentialité | ILA Paris', h1: 'Politique de Confidentialité', intro: 'Nous respectons votre vie privée et la sécurité des données. Cette page explique ce que nous collectons, comment nous l’utilisons et vos droits.', collectTitle: 'Collecte des données', collectDesc: 'Lors de l’inscription ou du contact, nous pouvons collecter votre nom, e‑mail, téléphone et informations de profil pour fournir nos services.', useTitle: 'Utilisation', useDesc: 'Vos données sont utilisées uniquement pour nos services éducatifs, l’amélioration du produit et le respect des obligations légales.', securityTitle: 'Sécurité', securityDesc: 'Nous appliquons des mesures techniques et organisationnelles raisonnables. Pour supprimer ou exporter vos données, contactez‑nous.', cookiesTitle: 'Cookies', cookiesDesc: 'Nous pouvons utiliser des cookies pour améliorer l’expérience et l’analyse. Vous pouvez les désactiver dans le navigateur.', contactTitle: 'Contact', contactDesc: 'Pour toute question, consultez la section Contact de la page d’accueil.' } });
+      tr['es'].pages = Object.assign({}, tr['es'].pages||{}, { privacy: { title: 'Política de Privacidad | ILA Paris', h1: 'Política de Privacidad', intro: 'Valoramos su privacidad y seguridad. Esta página explica qué recopilamos, cómo lo usamos y sus derechos.', collectTitle: 'Recopilación de datos', collectDesc: 'Al registrarse o contactarnos, podemos recopilar nombre, correo, teléfono e información de perfil para prestar servicios.', useTitle: 'Uso de datos', useDesc: 'Usamos la información solo para servicios educativos, mejora del producto y cumplimiento legal.', securityTitle: 'Seguridad', securityDesc: 'Aplicamos medidas técnicas y organizativas razonables. Para borrar o exportar datos, contáctenos.', cookiesTitle: 'Cookies', cookiesDesc: 'Podemos usar cookies para mejorar la experiencia y la analítica. Puede desactivarlas en el navegador.', contactTitle: 'Contacto', contactDesc: 'Para consultas, visite la sección de contacto en la página principal.' } });
+      tr['it'].pages = Object.assign({}, tr['it'].pages||{}, { privacy: { title: 'Informativa sulla Privacy | ILA Paris', h1: 'Informativa sulla Privacy', intro: 'Tuteliamo la tua privacy e sicurezza dei dati. Questa pagina spiega cosa raccogliamo, come lo usiamo e i tuoi diritti.', collectTitle: 'Raccolta dati', collectDesc: 'Durante la registrazione o il contatto, possiamo raccogliere nome, e‑mail, telefono e informazioni di profilo per fornire servizi.', useTitle: 'Uso dei dati', useDesc: 'Utilizziamo i dati solo per servizi educativi, miglioramento del prodotto e obblighi di legge.', securityTitle: 'Sicurezza', securityDesc: 'Adottiamo misure tecniche e organizzative ragionevoli. Per eliminare o esportare i dati, contattaci.', cookiesTitle: 'Cookie', cookiesDesc: 'Possiamo usare cookie per migliorare l’esperienza e l’analisi. Puoi disattivarli nelle impostazioni del browser.', contactTitle: 'Contattaci', contactDesc: 'Per domande, visita la sezione Contatti della homepage.' } });
+      tr['ar'].pages = Object.assign({}, tr['ar'].pages||{}, { privacy: { title: 'سياسة الخصوصية | ILA Paris', h1: 'سياسة الخصوصية', intro: 'نقدّر خصوصيتك وأمان بياناتك. توضح هذه الصفحة ما نجمعه وكيف نستخدمه ونخزّنه وحقوقك.', collectTitle: 'جمع البيانات', collectDesc: 'عند التسجيل أو التواصل، قد نجمع الاسم والبريد والهاتف ومعلومات الخلفية لتقديم الخدمات.', useTitle: 'استخدام البيانات', useDesc: 'نستخدم بياناتك فقط لتقديم الخدمات التعليمية وتحسين المنتج والامتثال القانوني.', securityTitle: 'الأمان', securityDesc: 'نتخذ تدابير تقنية وتنظيمية معقولة لحماية البيانات. لحذف أو تصدير بياناتك، تواصل معنا.', cookiesTitle: 'ملفات تعريف الارتباط', cookiesDesc: 'قد نستخدم ملفات تعريف الارتباط لتحسين التجربة والتحليلات. يمكنك تعطيلها من إعدادات المتصفح.', contactTitle: 'اتصل بنا', contactDesc: 'للاستفسارات، زر قسم الاتصال في الصفحة الرئيسية.' } });
+      window.translations = tr;
+    })();
+    function t(key){ const langDict = translations[window.__lang] || {}; const parts = String(key||'').split('.'); let cur = langDict; for (let i=0;i<parts.length;i++){ const p=parts[i]; if (cur && typeof cur==='object' && Object.prototype.hasOwnProperty.call(cur,p)) cur=cur[p]; else return undefined; } return typeof cur==='string'?cur:undefined; }
+    function applyLang(lang){ window.__lang = lang; localStorage.setItem('ila-lang', lang); document.documentElement.lang = (lang==='zh-TW')?'zh-Hant':lang; document.documentElement.dir = (lang==='ar')?'rtl':'ltr'; document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); const v=t(k); if (v && el.tagName!=='TITLE') el.textContent=v; else if (el.tagName==='TITLE') document.title=v||document.title; }); }
+    (function(){ const sel=document.getElementById('language-switcher'); const saved=localStorage.getItem('ila-lang')||'zh-CN'; sel.value=saved; applyLang(saved); sel.addEventListener('change',(e)=>applyLang(e.target.value)); })();
+  </script>
+</body>
+</html>
